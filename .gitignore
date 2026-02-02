@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+backend/downloads/
+backend/bin/
+backend/ffmpeg.zip
+backend/ffmpeg_temp/
+*.log
+.DS_Store
+.vscode/
+node_modules/
+venv/
+env/
+.env
+dist/
+build/
